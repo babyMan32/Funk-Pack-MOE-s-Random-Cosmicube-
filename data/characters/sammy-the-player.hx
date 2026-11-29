@@ -13,7 +13,7 @@ function onLoad()
 
 function onCreatePost()
 {
-	if (gf.curCharacter.contains('nene'))
+	if (gf?.curCharacter?.contains('nene'))
 	{
 		parent.playAnim('sammyjon', true);
 		parent.specialAnim = true;
