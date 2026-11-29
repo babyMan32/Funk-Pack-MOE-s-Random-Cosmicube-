@@ -1,13 +1,15 @@
 {
+	"pausePortrait": "",
 	"animations": [
 		{
-			"offsets": [
-				1,
-				-9
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				0,
+				0
+			],
 			"anim": "danceLeft",
+			"fps": 24,
+			"name": "Idle",
 			"indices": [
 				0,
 				1,
@@ -24,17 +26,17 @@
 				12,
 				13,
 				14
-			],
-			"name": "Idle"
+			]
 		},
 		{
-			"offsets": [
-				1,
-				-9
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				0,
+				0
+			],
 			"anim": "danceRight",
+			"fps": 24,
+			"name": "Idle",
 			"indices": [
 				15,
 				16,
@@ -50,36 +52,36 @@
 				26,
 				27,
 				28
-			],
-			"name": "Idle"
+			]
 		},
 		{
-			"loop": false,
 			"offsets": [
-				-2,
-				-16
+				-4,
+				-12
 			],
-			"anim": "sad",
+			"loop": false,
 			"fps": 24,
-			"name": "GFMiss",
-			"indices": []
+			"anim": "sad",
+			"indices": [],
+			"name": "GFMiss"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/d-sides_newGF/Morbius_GF",
+	"image": "characters/d-sides_newGF/SnailGF",
 	"position": [
 		225,
 		180
 	],
-	"flags": {
-		"defeatRetro": "KinoGF",
-		"dangerSkateboard": true
-	},
 	"dance_every": 1,
 	"gameover_intial_sound": null,
+	"flags": {
+		"dangerSkateboard": true,
+		"defeatRetro": "KinoGF"
+	},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "gf_d-sides",
+	"afterimages": true,
 	"gameover_character": null,
 	"vslice_sustains": false,
 	"flip_x": false,

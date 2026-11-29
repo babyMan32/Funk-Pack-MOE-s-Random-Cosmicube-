@@ -106,6 +106,4 @@ function noteMiss(note)
 		gf.playAnim('drop70', true);
 		gf.specialAnim = true;
 	}
-
-	playedAnim = false;
 }

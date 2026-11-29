@@ -30,9 +30,6 @@ var number = 0;
 var gunBlast;
 var whenIShit;
 
-var walkingFuckers = [];
-var deadFuckers = [];
-
 function onCreatePost()
 {
 	for (bitch in 0...fuckYouLegacy.length) if (PlayState.SONG.song == fuckYouLegacy[bitch]) layer = boyfriendGroup;
@@ -75,66 +72,58 @@ function onBeatHit()
 		amongWalking = true;
 
 		willBeKilled.flipX = flip;
-
-		walkingFuckers.push(willBeKilled);
 	}
 
-	for (i in 0...walkingFuckers.length)
+	if (amongWalking && !shouldWalk && curBeat % 2 == 0)
 	{
-		if (amongWalking && !shouldWalk && curBeat % 2 == 0)
-		{
-			walkingFuckers[i]?.animation.play('idle', false);
-		}
+		willBeKilled?.animation.play('idle', false);
 	}
 }
 
 function onUpdatePost(elapsed:Float):Void
 {
-	for (i in 0...walkingFuckers.length)
+	if (willBeKilled != null)
 	{
-		if (walkingFuckers != null)
+		shouldWalk = FlxG.random.bool(0.5) ? !shouldWalk : shouldWalk;
+
+		if (!shouldWalk && willBeKilled?.getAnimName() == 'walk')
 		{
-			shouldWalk = FlxG.random.bool(0.5) ? !shouldWalk : shouldWalk;
+			willBeKilled?.animation.play('idle', true);
+			regret = FlxG.random.bool(35);
+		}
 
-			if (!shouldWalk && walkingFuckers[i]?.getAnimName() == 'walk')
+		if (shouldWalk && willBeKilled?.getAnimName() == 'idle') willBeKilled?.animation.play('walk', true);
+
+		if (shouldWalk)
+		{
+			var speed = (elapsed * 333);
+
+			willBeKilled?.x += speed * (flip ? -1 : 1) * (regret ? -1 : 1);
+
+			if (regret)
 			{
-				walkingFuckers[i]?.animation.play('idle', true);
-				regret = FlxG.random.bool(35);
+				distanceAway += speed;
+				willBeKilled?.flipX = !flip;
+			}
+			else if (!regret)
+			{
+				distanceAway = 0;
+				willBeKilled?.flipX = flip;
 			}
 
-			if (shouldWalk && walkingFuckers[i]?.getAnimName() == 'idle') walkingFuckers[i]?.animation.play('walk', true);
+			if (distanceAway >= 100) theKillFunction(willBeKilled);
+		}
 
-			if (shouldWalk)
-			{
-				var speed = (elapsed * 333);
-
-				walkingFuckers[i]?.x += speed * (flip ? -1 : 1) * (regret ? -1 : 1);
-
-				if (regret)
-				{
-					distanceAway += speed;
-					walkingFuckers[i]?.flipX = !flip;
-				}
-				else if (!regret)
-				{
-					distanceAway = 0;
-					walkingFuckers[i]?.flipX = flip;
-				}
-
-				if (distanceAway >= 100) theKillFunction(walkingFuckers[i]);
-			}
-
-			if (walkingFuckers[i]?.x >= (parent.x + variance) && !flip || walkingFuckers[i]?.x <= (parent.x + 1200 + variance) && flip)
-			{
-				theKillFunction(walkingFuckers[i], i);
-			}
+		if (willBeKilled?.x >= (parent.x + variance) && !flip || willBeKilled?.x <= (parent.x + 1200 + variance) && flip)
+		{
+			theKillFunction();
 		}
 	}
 }
 
-function theKillFunction(person, index)
+function theKillFunction()
 {
-	var exclude = ((person?.x < parent.x + 600) ? [1,2] : [3,4]);
+	var exclude = ((willBeKilled?.x < parent.x + 600) ? [1,2] : [3,4]);
 
 	var numb = FlxG.random.int(1, 4, exclude);
 
@@ -160,32 +149,30 @@ function theKillFunction(person, index)
 	}
 	else if (!accidentalKill || accidentalKill && !playerCanBeKilled)
 	{
-		var body = new FlxSprite(person?.x + (person?.flipX ? 130 : 50), person?.y + 310);
+		var body = new FlxSprite(willBeKilled?.x + (willBeKilled?.flipX ? 130 : 50), willBeKilled?.y + 310);
 		body.frames = Paths.getSparrowAtlas(bodyColor, null, null, PathsTestMode.LOOSE);
 		body.animation.addByPrefix('death', 'dies', 24, false);
 		stage.insert(stage.members.indexOf(layer) - 0, body);
 		body.scale.set(0.8, 0.8);
 		body.updateHitbox();
-		body.flipX = !person?.flipX;
+		body.flipX = !willBeKilled?.flipX;
 
 		body.animation.play('death', true);
 
-		walkingFuckers[index].destroy();
-		walkingFuckers.remove(walkingFuckers[index]);
+		willBeKilled.destroy();
 		amongWalking = false;
+		willBeKilled = null;
 		regret = false;
-
-		deadFuckers.push(body);
 	}
 }
 
 function onGameOver()
 {
-	if (walkingFuckers != null)
+	if (willBeKilled != null)
 	{
-		walkingFuckers.destroy();
-		walkingFuckers = null;
+		willBeKilled.destroy();
 		amongWalking = false;
+		willBeKilled = null;
 		regret = false;
 	}
 }

@@ -42,7 +42,7 @@ function onCreatePost()
 	if (dad.curCharacter != specialFuck) return;
 
 	playShoot = FlxG.random.bool();
-	boom = FlxG.random.bool(8);
+	boom = FlxG.random.bool(100);
 
 	var path = Paths.json('pico-sounds/' + Paths.sanitize(songName), null, PathsTestMode.LOOSE);
 

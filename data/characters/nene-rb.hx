@@ -1,4 +1,6 @@
-var ext = 'characters/neneshit/abot/';
+import funkin.objects.stageobjects.ABotVis;
+
+var ext = 'characters/abot/';
 var lookingLeft = false;
 
 var abot;
@@ -10,6 +12,8 @@ var floatingStages = ['ejected', 'ejectedErected'];
 var nene_laugh;
 
 var yollowExploding = ['D\'low', 'D\'low (Pico Mix)'];
+
+var visu;
 
 function onCreatePost()
 {
@@ -37,6 +41,12 @@ function onCreatePost()
 	a_bot_screen = new FlxSprite(-250, 540).loadGraphic(Paths.image('${ext}stereoBG', null, null, PathsTestMode.LOOSE));
 	abot.add(a_bot_screen);
 
+	visu = new ABotVis(audio.inst, false);
+	abot.add(visu);
+	visu.x -= 200;
+	visu.y += 590;
+	visu.visible = false; // ironic, huh?
+
 	a_bot = new FunkinSprite(-410, 500).loadAtlas('${ext}abotSystem', null, PathsTestMode.LOOSE);
 	abot.add(a_bot);
 
@@ -46,6 +56,17 @@ function onCreatePost()
 	nene_laugh = FlxG.sound.load(Paths.sound('darnell/nene_laugh', null, PathsTestMode.LOOSE));
 
 	lookLeft();
+}
+
+function onSongStart()
+{
+	visu.initAnalyzer();
+	visu.visible = true;
+}
+
+function onEndSong()
+{
+	visu.visible = false;
 }
 
 function platformFloat()

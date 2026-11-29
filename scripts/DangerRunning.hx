@@ -133,7 +133,7 @@ function onUpdatePost(elapsed):Void
 
 	dadLegs.x = dad.x;
 
-	oppInDanger = (healthBar.percent >= 80) ? true : false;
+	oppInDanger = (playHUD.iconP2.animation.frameIndex == 1) ? true : false;
 	bonusGain = (combo / 100000) * 2;
 }
 

@@ -1,0 +1,129 @@
+{
+	"pausePortrait": "",
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "buttfuck idle"
+		},
+		{
+			"offsets": [
+				29,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "buttfuck left"
+		},
+		{
+			"offsets": [
+				4,
+				19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "buttfuck down"
+		},
+		{
+			"offsets": [
+				13,
+				46
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "buttfuck up"
+		},
+		{
+			"offsets": [
+				-28,
+				3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "buttfuck right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				3
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "buttfuck miss left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				20
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "buttfuck miss down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				13,
+				45
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "buttfuck miss up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				1
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "buttfuck miss right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/d-sides_newBF/Buttfuck_old",
+	"position": [
+		0,
+		340
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"flags": {},
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "buttfuck",
+	"afterimages": true,
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -39696,
+	"camera_position": [
+		-80,
+		130
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 8,
+	"scale": 0.7,
+	"_editor_isPlayer": true
+}

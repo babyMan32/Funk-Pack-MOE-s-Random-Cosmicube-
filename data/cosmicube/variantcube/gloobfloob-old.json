@@ -1,0 +1,13 @@
+{
+	"type": "speakerSkin",
+	"price": 250,
+
+	"title": "Gloobfloob (Old Variant)",
+	"description": "she sit",
+
+	"node":
+	{
+		"parent": "buttfuck-old",
+		"direction": "north"
+	}
+}

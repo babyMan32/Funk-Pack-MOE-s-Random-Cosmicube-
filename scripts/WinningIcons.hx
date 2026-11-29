@@ -6,40 +6,18 @@ function onUpdatePost(elapsed:Float):Void
 	winconP = boyfriend.getFlag('winningIcon') ?? false;
 	winconO = dad.getFlag('winningIcon') ?? false;
 
-	if (health >= 1.6)
+	if (playHUD.iconP2.animation.frameIndex == 1)
 	{
 		if (winconP)
 		{
-			playHUD.iconP1.animation.curAnim.curFrame = 2;
-		}
-
-		if (winconO)
-		{
-			playHUD.iconP2.animation.curAnim.curFrame = 1;
+			playHUD.iconP1.animation.frameIndex = 2;
 		}
 	}
-	else if (health < 1.6 && health > 0.4)
+	else if (playHUD.iconP1.animation.frameIndex == 1)
 	{
-		if (winconP)
-		{
-			playHUD.iconP1.animation.curAnim.curFrame = 0;
-		}
-
 		if (winconO)
 		{
-			playHUD.iconP2.animation.curAnim.curFrame = 0;
-		}
-	}
-	else
-	{
-		if (winconP)
-		{
-			playHUD.iconP1.animation.curAnim.curFrame = 1;
-		}
-
-		if (winconO)
-		{
-			playHUD.iconP2.animation.curAnim.curFrame = 2;
+			playHUD.iconP2.animation.frameIndex = 2;
 		}
 	}
 

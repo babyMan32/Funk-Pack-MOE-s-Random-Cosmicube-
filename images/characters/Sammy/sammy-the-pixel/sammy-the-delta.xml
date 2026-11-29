@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="spritesheet.png">
+	<SubTexture name="firstdeath0000" x="5" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0001" x="5" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0002" x="56" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0003" x="56" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0004" x="107" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0005" x="107" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0006" x="158" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0007" x="158" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0008" x="209" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0009" x="209" y="5" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0010" x="5" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0011" x="5" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0012" x="56" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0013" x="56" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0014" x="107" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0015" x="107" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0016" x="158" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0017" x="158" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0018" x="209" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0019" x="209" y="81" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0020" x="5" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0021" x="5" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0022" x="56" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0023" x="56" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0024" x="107" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0025" x="107" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0026" x="158" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0027" x="158" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0028" x="209" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0029" x="209" y="157" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0030" x="5" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0031" x="5" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0032" x="56" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0033" x="56" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0034" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="firstdeath0035" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="deathloop0000" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="deathloop0001" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="deathconfirm0000" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+	<SubTexture name="deathconfirm0001" x="107" y="233" width="46" height="71" frameX="-4" frameY="0" frameWidth="50" frameHeight="71" />
+</TextureAtlas>
