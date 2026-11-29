@@ -77,7 +77,7 @@ function onEvent(name, value1, value2)
 				case 'singLEFTmiss':
 					parent.playAnimForDuration('singLEFTmiss-alt', 2.2, true);
 
-					if (FlxG.random.bool(100))
+					if (FlxG.random.bool(1))
 					{
 						health = 0.000000001;
 						parent.stunned = true;
