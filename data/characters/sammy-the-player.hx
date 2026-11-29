@@ -20,6 +20,15 @@ function onCreatePost()
 		specialMoment = true;
 	}
 
+	if (dad.curCharacter == boyfriend.getFlag('variants')?.monotone)
+	{
+		parent.playAnim('sammyjon', true);
+		dad.playAnim('sammyjon', true);
+		parent.specialAnim = true;
+		dad.specialAnim = true;
+		specialMoment = true;
+	}
+
 	parent.useRenderTexture = true;
 }
 
@@ -27,11 +36,15 @@ function onUpdatePost(elapsed:Float):Void
 {
 	if (inCutscene || cpuControlled) return;
 
-	if (controls.NOTE_TAUNT_P && parent.getAnimName() != 'sammyjon')
+	if (controls.NOTE_TAUNT_P)
 	{
-		parent.playAnim('sammyjon', true);
-		parent.specialAnim = parent.holding = true;
 		taunt.play(true);
+
+		if (parent.getAnimName() != 'sammyjon')
+		{
+			parent.playAnim('sammyjon', true);
+			parent.specialAnim = parent.holding = true;
+		}
 	}
 
 	if (controls.NOTE_TAUNT_R && parent.getAnimName() == 'sammyjon' && !specialMoment)
