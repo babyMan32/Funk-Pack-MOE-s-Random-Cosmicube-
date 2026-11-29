@@ -19,6 +19,8 @@ function onCreatePost()
 		parent.specialAnim = true;
 		specialMoment = true;
 	}
+
+	parent.useRenderTexture = true;
 }
 
 function onUpdatePost(elapsed:Float):Void
