@@ -1,0 +1,214 @@
+{
+	"pausePortrait": null,
+	"animations": [
+		{
+			"offsets": [
+				-14,
+				-8
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-intro",
+			"loop": false,
+			"name": "bfintroidle"
+		},
+		{
+			"offsets": [
+				82,
+				2
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "intro",
+			"loop": false,
+			"name": "bfintroanim"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle",
+			"loop": false,
+			"name": "bfidle"
+		},
+		{
+			"offsets": [
+				29,
+				-35
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "bfdown"
+		},
+		{
+			"offsets": [
+				50,
+				2
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "bfleft"
+		},
+		{
+			"offsets": [
+				-68,
+				-30
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "bfright"
+		},
+		{
+			"offsets": [
+				-34,
+				81
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP",
+			"loop": false,
+			"name": "bfup"
+		},
+		{
+			"offsets": [
+				27,
+				-36
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "bfdownmiss"
+		},
+		{
+			"offsets": [
+				50,
+				7
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "bfleftmiss"
+		},
+		{
+			"offsets": [
+				-80,
+				-30
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "bfrightmiss"
+		},
+		{
+			"offsets": [
+				-33,
+				84
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "bfupmiss"
+		},
+		{
+			"offsets": [
+				82,
+				2
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "intro-fast",
+			"loop": false,
+			"name": "bfintroanim"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/d-sides_newBF/BF_Stick",
+	"position": [
+		10,
+		240
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"flags": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "bfstickd",
+	"afterimages": true,
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -1813032,
+	"camera_position": [
+		0,
+		0
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 8,
+	"scale": 1,
+	"_editor_isPlayer": true
+}
