@@ -13,6 +13,8 @@ function onLoad()
 
 function onCreatePost()
 {
+	if (parent.curCharacter != 'sammy-the-player') return;
+
 	if (gf?.curCharacter?.contains('nene'))
 	{
 		parent.playAnim('sammyjon', true);
@@ -20,7 +22,7 @@ function onCreatePost()
 		specialMoment = true;
 	}
 
-	if (dad.curCharacter == boyfriend.getFlag('variants')?.monotone)
+	if (dad.curCharacter == parent.getFlag('variants')?.monotone)
 	{
 		parent.playAnim('sammyjon', true);
 		dad.playAnim('sammyjon', true);
@@ -35,6 +37,8 @@ function onCreatePost()
 function onUpdatePost(elapsed:Float):Void
 {
 	if (inCutscene || cpuControlled) return;
+
+	if (parent.curCharacter != 'sammy-the-player') return;
 
 	if (controls.NOTE_TAUNT_P)
 	{
@@ -56,6 +60,10 @@ function onUpdatePost(elapsed:Float):Void
 
 function goodNoteHitPre(note)
 {
+	if (specialMoment) specialMoment = false;
+
+	if (parent.curCharacter != 'sammy-the-player') return;
+
 	if (note.noteType == 'Hey!')
 	{
 		parent.playAnimForDuration('sammyjon', 0.6);
@@ -63,12 +71,12 @@ function goodNoteHitPre(note)
 		note.noAnimation = true;
 		taunt.play(true);
 	}
-
-	if (specialMoment) specialMoment = false;
 }
 
 function onEvent(name, value1, value2)
 {
+	if (parent.curCharacter != 'sammy-the-player') return;
+
 	switch (name)
 	{
 		case 'Play Animation':
@@ -111,9 +119,18 @@ function onEvent(name, value1, value2)
 
 function onSpawnNote(note)
 {
+	if (parent.curCharacter != 'sammy-the-player') return;
+
 	if (!heIsFuckingDead) return;
 
 	if (note.lane != 0) return;
 
 	note.ignoreNote = true;
+}
+
+function noteMiss(note)
+{
+	if (parent.curCharacter != 'sammy-the-player') return;
+
+	FlxG.sound.play(Paths.sound('miss/miss-' + FlxG.random.int(1,3), null, PathsTestMode.LOOSE));
 }
