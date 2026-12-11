@@ -134,3 +134,10 @@ function noteMiss(note)
 
 	FlxG.sound.play(Paths.sound('miss/miss-' + FlxG.random.int(1,3), null, PathsTestMode.LOOSE));
 }
+
+function noteMissPress(note)
+{
+	if (parent.curCharacter != 'sammy-the-player') return;
+
+	FlxG.sound.play(Paths.sound('miss/miss-' + FlxG.random.int(1,3), null, PathsTestMode.LOOSE));
+}
