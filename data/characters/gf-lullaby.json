@@ -1,0 +1,173 @@
+{
+	"pausePortrait": null,
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle",
+			"loop": false,
+			"name": "gf_idle_not_hypno_2s instance 1"
+		},
+		{
+			"offsets": [
+				10,
+				-8
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-midHealth",
+			"loop": false,
+			"name": "gf_idle_ok_maybe_shes_hypno_2s instance 1"
+		},
+		{
+			"offsets": [
+				54,
+				-23
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-lowHealth",
+			"loop": false,
+			"name": "gf_idle_ok_shes_hypno_2s instance 1"
+		},
+		{
+			"offsets": [
+				-11,
+				-124
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "gf_down instance 1"
+		},
+		{
+			"offsets": [
+				-11,
+				-135
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "gf_down_MISS instance 1"
+		},
+		{
+			"offsets": [
+				73,
+				-24
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "gf_left_alt instance 1"
+		},
+		{
+			"offsets": [
+				74,
+				-28
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "gf_left_alt_MISS instance 1"
+		},
+		{
+			"offsets": [
+				-4,
+				-42
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "gf_right_better instance 1"
+		},
+		{
+			"offsets": [
+				3,
+				-60
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "gf_right_better_miss instance 1"
+		},
+		{
+			"offsets": [
+				-18,
+				50
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP",
+			"loop": false,
+			"name": "gf_up instance 1"
+		},
+		{
+			"offsets": [
+				-32,
+				50
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "gf_up_MISS instance 1"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Hypno Girlfriend",
+	"position": [
+		0,
+		260
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"flags": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "gf-hypno",
+	"afterimages": true,
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -5963700,
+	"camera_position": [
+		0,
+		0
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 8,
+	"scale": 1,
+	"_editor_isPlayer": true
+}
