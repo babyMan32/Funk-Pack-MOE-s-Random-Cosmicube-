@@ -23,13 +23,13 @@ function onUpdatePost(elapsed:Float):Void
 
 	if ((boyfriend.getFlag('customColors') ?? false) == true)
 	{
-		colorP = boyfriend.getFlag('healthBarColor' + playHUD.iconP1.animation.curAnim.curFrame) ?? boyfriend.healthColour;
+		colorP = boyfriend.getFlag('healthBarColor' + playHUD.iconP1.animation.frameIndex) ?? boyfriend.healthColour;
 		playHUD.healthBar.setColors(null, Std.parseInt(colorP));
 	}
 	
 	if ((dad.getFlag('customColors') ?? false) == true)
 	{
-		colorO = dad.getFlag('healthBarColor' + playHUD.iconP2.animation.curAnim.curFrame) ?? dad.healthColour;
+		colorO = dad.getFlag('healthBarColor' + playHUD.iconP2.animation.frameIndex) ?? dad.healthColour;
 		playHUD.healthBar.setColors(Std.parseInt(colorO), null);
 	}
 }
