@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Double//Slash (Plush)",
 	"description": "whens Double//Slash mix bro\n\n Added/Written by Idk's FNF Stuff",
 
@@ -9,7 +9,7 @@
 		"parent": "pin-righty",
 		"direction": "west"
 	},
-	
+
 	"color": [
 		255,
 		255,

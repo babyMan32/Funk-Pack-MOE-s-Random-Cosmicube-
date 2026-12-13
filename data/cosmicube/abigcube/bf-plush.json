@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Boyfriend.XML Plushie",
 	"description": "hey look\n\n\nit's me\n\nRequested by w_gam1ng",
 
@@ -9,7 +9,7 @@
 		"parent": "bfFH",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		49,
 		176,

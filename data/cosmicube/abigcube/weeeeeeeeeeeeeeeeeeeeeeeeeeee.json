@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "MERRYGOROUND",
 	"description": "bullshit\n\nRequested by asserelrefaey.",
 
@@ -9,7 +9,7 @@
 		"parent": "wawa-cat",
 		"direction": "east"
 	},
-	
+
 	"color": [
 		255,
 		255,

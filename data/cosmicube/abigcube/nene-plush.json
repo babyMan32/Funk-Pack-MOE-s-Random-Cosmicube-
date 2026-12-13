@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Nene Plushie",
 	"description": "watch out for that knife",
 
@@ -9,7 +9,7 @@
 		"parent": "gf-plush",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		255,
 		158,

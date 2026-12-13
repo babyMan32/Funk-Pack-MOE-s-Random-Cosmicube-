@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Birthday Kludge",
 	"description": "he is blue for an amazing reason",
 
@@ -9,7 +9,7 @@
 		"parent": "Rush134Body",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		75,
 		188,

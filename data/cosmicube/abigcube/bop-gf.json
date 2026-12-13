@@ -1,0 +1,12 @@
+{
+	"type": "speakerSkin",
+	"price": 250,
+
+	"title": "Girlfriend (Bopcity)",
+	"description": "BOP CITYYYYY 2!",
+
+	"node": {
+		"direction": "west",
+		"parent": "bop-bf"
+	}
+}

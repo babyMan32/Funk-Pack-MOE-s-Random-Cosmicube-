@@ -1,10 +1,10 @@
 {
 	"type": "playerSkin",
 	"price": 250,
-	
+
 	"title": "IronMouse (Rewired)",
 	"description": "Cry for Me.",
-	"hint": "Unlocked by receiving a rank of A or higher on GO GO GO!.",
+	"hint": "Unlocked by receiving a rank of A or higher on \"GO GO GO!\".",
 
 	"node": {
 		"direction": "west",

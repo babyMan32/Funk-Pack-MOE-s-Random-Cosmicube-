@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": -500,
-	
+
 	"title": "Tlels",
 	"description": "le goober shimmys",
 
@@ -9,7 +9,7 @@
 		"parent": "indie-celo-bf",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		255,
 		165,

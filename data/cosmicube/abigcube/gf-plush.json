@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Girlfriend Plushie",
 	"description": "cuddly goober plushie\n\nRequested by w_gam1ng",
 
@@ -9,7 +9,7 @@
 		"parent": "bf-plush",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		165,
 		0,

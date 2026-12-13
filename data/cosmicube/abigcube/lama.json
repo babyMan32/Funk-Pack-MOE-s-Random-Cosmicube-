@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Lama",
 	"description": "Okay\n\nRequested by shannels_yt",
 
@@ -9,7 +9,7 @@
 		"parent": "flipnotebf-ytpi",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		225,
 		203,

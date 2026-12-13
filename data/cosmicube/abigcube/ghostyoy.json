@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Ghostyoy",
 	"description": "fucking lard",
 
@@ -9,7 +9,7 @@
 		"parent": "sammy-the-player",
 		"direction": "east"
 	},
-	
+
 	"color": [
 		206,
 		150,

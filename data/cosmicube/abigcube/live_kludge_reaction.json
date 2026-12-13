@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Live Reaction",
 	"description": "live Rush134Body reaction",
 
@@ -9,7 +9,7 @@
 		"parent": "green-mix-playable",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		75,
 		188,

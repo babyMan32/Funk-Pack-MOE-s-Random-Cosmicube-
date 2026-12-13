@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Remagets",
 	"description": "glungus",
 
@@ -9,7 +9,7 @@
 		"parent": "nene-plush",
 		"direction": "east"
 	},
-	
+
 	"color": [
 		149,
 		92,

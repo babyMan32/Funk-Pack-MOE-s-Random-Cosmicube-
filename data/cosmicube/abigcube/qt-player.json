@@ -1,10 +1,10 @@
 {
 	"type": "playerSkin",
 	"price": 250,
-	
+
 	"title": "QT (Rewired, Playable)",
-	"description": "Hiii cutie!~",
-	"hint": "Unlocked by receiving a rank of A or higher on Blissful (Erect).",
+	"description": "Hiii cutie~!",
+	"hint": "Unlocked by receiving a rank of A or higher on \"Blissful (Erect)\".",
 
 	"node": {
 		"parent": "speedrunnerMario",

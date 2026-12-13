@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Idk's Spooky Stuff",
 	"description": "w ragebait",
 
@@ -9,7 +9,7 @@
 		"parent": "weeeeeeeeeeeeeeeeeeeeeeeeeeee",
 		"direction": "east"
 	},
-	
+
 	"color": [
 		255,
 		255,

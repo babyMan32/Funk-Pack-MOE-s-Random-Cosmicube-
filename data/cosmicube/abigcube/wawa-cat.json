@@ -1,7 +1,7 @@
 {
 	"type": "pet",
 	"price": 300,
-	
+
 	"title": "Wawa Cat",
 	"description": "look at it go",
 
@@ -9,7 +9,7 @@
 		"parent": "bf-plumb",
 		"direction": "south"
 	},
-	
+
 	"color": [
 		218,
 		149,
