@@ -138,7 +138,7 @@
 	"dance_every": 2,
 	"gameover_intial_sound": null,
 	"flags": null,
-	"scalableOffsets": false,
+	"scalableOffsets": true,
 	"gameover_confirm_sound": null,
 	"healthicon": "bf-old",
 	"afterimages": true,
