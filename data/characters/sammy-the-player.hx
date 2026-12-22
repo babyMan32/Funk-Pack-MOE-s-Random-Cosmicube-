@@ -13,7 +13,7 @@ function onLoad()
 
 function onCreatePost()
 {
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	if (gf?.curCharacter?.contains('nene'))
 	{
@@ -22,7 +22,7 @@ function onCreatePost()
 		specialMoment = true;
 	}
 
-	if (dad.curCharacter == parent.getFlag('variants')?.monotone)
+	if (dad.curCharacter == boyfriend.getFlag('variants')?.monotone)
 	{
 		parent.playAnim('sammyjon', true);
 		dad.playAnim('sammyjon', true);
@@ -38,7 +38,7 @@ function onUpdatePost(elapsed:Float):Void
 {
 	if (inCutscene || cpuControlled) return;
 
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	if (controls.NOTE_TAUNT_P)
 	{
@@ -62,7 +62,7 @@ function goodNoteHitPre(note)
 {
 	if (specialMoment) specialMoment = false;
 
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	if (note.noteType == 'Hey!')
 	{
@@ -75,7 +75,7 @@ function goodNoteHitPre(note)
 
 function onEvent(name, value1, value2)
 {
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	switch (name)
 	{
@@ -119,7 +119,7 @@ function onEvent(name, value1, value2)
 
 function onSpawnNote(note)
 {
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	if (!heIsFuckingDead) return;
 
@@ -130,14 +130,14 @@ function onSpawnNote(note)
 
 function noteMiss(note)
 {
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	FlxG.sound.play(Paths.sound('miss/miss-' + FlxG.random.int(1,3), null, PathsTestMode.LOOSE));
 }
 
 function noteMissPress(note)
 {
-	if (parent.curCharacter != 'sammy-the-player') return;
+	if (boyfriend.curCharacter != 'sammy-the-player') return;
 
 	FlxG.sound.play(Paths.sound('miss/miss-' + FlxG.random.int(1,3), null, PathsTestMode.LOOSE));
 }
