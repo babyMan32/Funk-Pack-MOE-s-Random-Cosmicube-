@@ -34,7 +34,7 @@ function onUpdatePost(elapsed:Float):Void
 {
 	if (!theloggo) return;
 
-	if (getSongTime() >= 60000)
+	if (getSongTime() >= audio?.inst?.length - 1000)
 	{
 		health = 0;
 	}
