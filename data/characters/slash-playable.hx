@@ -3,16 +3,6 @@ var taunt:FlxSound;
 function onLoad()
 {
 	taunt = FlxG.sound.load(Paths.sound('special', null, PathsTestMode.LOOSE));
-
-	parent.animation.onFrameChange.add((animName) -> {
-		if (animName == 'goober')
-		{
-			if (parent.animation.curAnim.curFrame == 0)
-			{
-				taunt.play(true);
-			}
-		}
-	});
 }
 
 function onUpdatePost(elapsed:Float):Void
@@ -23,6 +13,7 @@ function onUpdatePost(elapsed:Float):Void
 	{
 		boyfriend.playAnim('goober', true);
 		boyfriend.specialAnim = boyfriend.holding = true;
+		taunt.play(true);
 	}
 }
 
@@ -33,5 +24,6 @@ function goodNoteHitPre(note)
 		boyfriend.playAnim('goober', true);
 		boyfriend.specialAnim = true;
 		note.noAnimation = true;
+		taunt.play(true);
 	}
 }
